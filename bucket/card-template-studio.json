@@ -1,12 +1,12 @@
 {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "description": "現場編集長アルバムのカードテンプレート（.TPL）編集アプリ",
     "homepage": "https://github.com/scottlz0310/card-template-studio",
     "license": "MIT OR Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/scottlz0310/card-template-studio/releases/download/v0.1.5/card-template-studio-x86_64-pc-windows-msvc.zip",
-            "hash": "d27e63e189043a1c0746aa077b93e60c1309aac9f5be873ca3c4bc2d64f016a3"
+            "url": "https://github.com/scottlz0310/card-template-studio/releases/download/v0.1.6/card-template-studio-x86_64-pc-windows-msvc.zip",
+            "hash": "f5de5c0c6ca97fb95ba34abd45a19da1a2571ab05731013d1fb2a71d533c161d"
         }
     },
     "bin": "card-template-studio.exe",
